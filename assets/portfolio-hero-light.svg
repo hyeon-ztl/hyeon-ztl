@@ -14,9 +14,9 @@
 <circle cx="692" cy="170" r="5" fill="#BBC8FF"/><circle cx="752" cy="121" r="6" fill="#E4DCFF"/><circle cx="854" cy="82" r="5.5" fill="#F2EAFF"/>
 <circle cx="752" cy="121" r="13" fill="none" stroke="#D9D0FF" stroke-opacity=".50"/>
 </g>
-<text x="44" y="55" font-size="14" fill="#CEDBFF" font-weight="700" letter-spacing="3.3">PORTFOLIO</text>
-<text x="42" y="121" font-size="56" fill="#FFFFFF" font-weight="750" letter-spacing="-1.9">Backend Developer</text>
-<text x="45" y="161" font-size="21" fill="#F1F4FF" font-weight="500" >문제의 원인을 찾고, 구조를 바꾸고, 결과를 검증합니다.</text>
-<text x="45" y="198" font-size="16" fill="#CEDBFF" font-weight="400" >Find the problem. Improve the system. Measure the impact.</text>
+<text x="55" y="57" font-size="12" fill="#CEDBFF" font-weight="700" letter-spacing="3">PORTFOLIO</text>
+<text x="52" y="112" font-size="42" fill="#FFFFFF" font-weight="750" letter-spacing="-1.15">Backend Developer</text>
+<text x="54" y="153" font-size="17" fill="#F1F4FF" font-weight="500" >문제의 원인을 찾고, 구조를 바꾸고, 결과를 검증합니다.</text>
+<text x="54" y="182" font-size="14" fill="#CEDBFF" font-weight="400" >Find the problem. Improve the system. Measure the impact.</text>
 </g>
 </svg>

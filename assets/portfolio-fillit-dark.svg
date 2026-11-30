@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="896" height="268" viewBox="0 0 896 268" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="300" viewBox="0 0 896 300" role="img">
 <title>FILLIT</title>
 <defs>
 <linearGradient id="card" x2="100%" y2="86%"><stop offset="0%" stop-color="#142138"/><stop offset="100%" stop-color="#192F4B"/></linearGradient>
 </defs>
 <g font-family="Inter, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', sans-serif">
-<rect x="0.5" y="0.5" width="895" height="267" rx="22" fill="url(#card)" stroke="#294976"/>
-<rect x="28" y="22" width="135" height="28" rx="9" fill="#203B60" />
-<text x="95.5" y="41" font-size="14" fill="#A9D0FF" font-weight="700" text-anchor="middle">우수 프로젝트 선정</text>
-<text x="176" y="41" font-size="15" fill="#A9C8EA" font-weight="550" >백엔드 개발 · 6인 팀 · 7주</text>
-<text x="27" y="97" font-size="45" fill="#DFEDFF" font-weight="750" letter-spacing="-1.3">FILLIT</text>
-<text x="29" y="126" font-size="20" fill="#A9C8EA" font-weight="500" >AI 기반 영어 학습 SNS</text>
-<svg x="753" y="17" xmlns="http://www.w3.org/2000/svg" width="110" height="44" viewBox="0 0 160 64"><rect data-backdrop="true" width="160" height="64" rx="12" fill="#fff"/><svg x="29" y="7" width="102" height="49" viewBox="0 0 85 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="895" height="299" rx="24" fill="url(#card)" stroke="#294976"/>
+<rect x="46" y="34" width="121" height="26" rx="8" fill="#203B60" />
+<text x="106.5" y="51" font-size="13" fill="#A9D0FF" font-weight="700" text-anchor="middle">우수 프로젝트 선정</text>
+<text x="181" y="51" font-size="14" fill="#A9C8EA" font-weight="550" >백엔드 개발 · 6인 팀 · 7주</text>
+<text x="45" y="112" font-size="34" fill="#DFEDFF" font-weight="750" letter-spacing="-0.65">FILLIT</text>
+<text x="46" y="141" font-size="17" fill="#A9C8EA" font-weight="500" >AI 기반 영어 학습 SNS</text>
+<svg x="754" y="33" xmlns="http://www.w3.org/2000/svg" width="96" height="38.4" viewBox="0 0 160 64"><rect data-backdrop="true" width="160" height="64" rx="12" fill="#fff"/><svg x="29" y="7" width="102" height="49" viewBox="0 0 85 41" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g filter="url(#filter0_d_4001_8874)">
 <path d="M2.84709 2.91305L4.96578 2.25096H7.87898L10.6598 1.58887H13.0433L16.0889 2.25096H19.929L23.1071 2.91305L24.2988 4.89932L23.7691 9.00428L22.445 12.3147L21.3856 17.2142L22.445 17.8763L23.1071 20.9219L21.3856 24.8944L19.929 26.351L17.1482 27.0131L14.3675 27.5428H8.80591H4.96578L2.84709 27.0131L1.92017 24.3648V22.9082L2.84709 20.9219L1.92017 20.1274V14.6983L2.84709 10.0636L1.92017 5.82625L2.84709 2.91305Z" fill="#F0D3D7"/>
 <path d="M7.87898 2.38338H7.89453L7.90965 2.37977L10.6753 1.72129H13.0291L16.0608 2.38035L16.0747 2.38338H16.0889H19.9154L23.0233 3.03086L24.1616 4.928L23.64 8.97068L22.322 12.2656L22.3179 12.2759L22.3155 12.2867L21.2562 17.1862L21.2365 17.2772L21.3154 17.3265L22.3274 17.959L22.9686 20.9084L21.2742 24.8187L19.8619 26.2309L17.1205 26.8836L14.355 27.4104H8.80591H4.98208L2.94849 26.902L2.05258 24.3423V22.9376L2.96709 20.9779L3.0096 20.8868L2.93327 20.8214L2.05258 20.0665V14.7114L2.97694 10.0896L2.98238 10.0624L2.97645 10.0353L2.0571 5.8326L2.95238 3.01888L4.98599 2.38338H7.87898Z" stroke="white" stroke-width="0.264836"/>
@@ -118,11 +118,11 @@
 </svg>
 
 </svg>
-<rect x="748" y="69" width="120" height="37" rx="10" fill="#203B60" />
-<text x="808" y="94" font-size="15" fill="#A9D0FF" font-weight="700" text-anchor="middle">저장소 보기 ↗</text>
-<text x="28" y="154" font-size="16" fill="#A9D0FF" font-weight="750" >AI 채팅 연결 안정화</text>
-<rect x="28" y="166" width="840" height="81" rx="13" fill="#141E30" stroke="#294976"/>
-<text x="45" y="199" font-size="25" fill="#A9D0FF" font-weight="750" >RabbitMQ로 AI 응답 비동기 처리</text>
-<text x="45" y="226" font-size="17" fill="#A9C8EA" font-weight="550" >Gemini 응답 대기로 끊기던 WebSocket 연결 개선</text>
+<rect x="744" y="82" width="106" height="31" rx="8" fill="#203B60" />
+<text x="797" y="102" font-size="13" fill="#A9D0FF" font-weight="700" text-anchor="middle">저장소 보기 ↗</text>
+<text x="46" y="180" font-size="15" fill="#A9D0FF" font-weight="750" >AI 채팅 연결 안정화</text>
+<rect x="46" y="195" width="804" height="71" rx="13" fill="#141E30" stroke="#294976"/>
+<text x="64" y="224" font-size="21" fill="#A9D0FF" font-weight="750" >RabbitMQ로 AI 응답 비동기 처리</text>
+<text x="64" y="248" font-size="15" fill="#A9C8EA" font-weight="550" >Gemini 응답 대기로 끊기던 WebSocket 연결 개선</text>
 </g>
 </svg>
