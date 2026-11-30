@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="234" viewBox="0 0 896 234" role="img">
+<title>Backend Developer</title>
+<defs>
+<linearGradient id="hero" x2="100%" y2="86%"><stop offset="0%" stop-color="#101B3D"/><stop offset="50%" stop-color="#253EA0"/><stop offset="100%" stop-color="#6347BF"/></linearGradient>
+<radialGradient id="bloom"><stop stop-color="#9878FF" stop-opacity=".53"/><stop offset="1" stop-color="#9878FF" stop-opacity="0"/></radialGradient>
+<clipPath id="edge"><rect width="896" height="234" rx="24"/></clipPath>
+</defs>
+<g font-family="Inter, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', sans-serif">
+<rect x="0" y="0" width="896" height="234" rx="24" fill="url(#hero)" />
+<g clip-path="url(#edge)">
+<circle cx="819" cy="67" r="182" fill="url(#bloom)"/>
+<path d="M543 233C633 218 632 117 729 100s110 4 179-75M591 236C669 215 665 139 752 121s107-19 158-69M641 237C706 211 699 164 782 143s85-22 128-56M690 238C736 217 751 191 817 167s68-25 93-50" fill="none" stroke="#D4E0FF" stroke-opacity=".23" stroke-width="1.25"/>
+<path d="M692 170C704 145 720 128 752 121s75-16 102-39" fill="none" stroke="#E9EBFF" stroke-opacity=".83" stroke-width="2"/>
+<circle cx="692" cy="170" r="5" fill="#BBC8FF"/><circle cx="752" cy="121" r="6" fill="#E4DCFF"/><circle cx="854" cy="82" r="5.5" fill="#F2EAFF"/>
+<circle cx="752" cy="121" r="13" fill="none" stroke="#D9D0FF" stroke-opacity=".50"/>
+</g>
+<text x="44" y="55" font-size="14" fill="#CEDBFF" font-weight="700" letter-spacing="3.3">PORTFOLIO</text>
+<text x="42" y="121" font-size="56" fill="#FFFFFF" font-weight="750" letter-spacing="-1.9">Backend Developer</text>
+<text x="45" y="161" font-size="21" fill="#F1F4FF" font-weight="500" >문제의 원인을 찾고, 구조를 바꾸고, 결과를 검증합니다.</text>
+<text x="45" y="198" font-size="16" fill="#CEDBFF" font-weight="400" >Find the problem. Improve the system. Measure the impact.</text>
+</g>
+</svg>
