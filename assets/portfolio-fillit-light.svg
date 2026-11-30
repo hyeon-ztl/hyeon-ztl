@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="896" height="247" viewBox="0 0 896 247" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="268" viewBox="0 0 896 268" role="img">
 <title>FILLIT</title>
 <defs>
 <linearGradient id="card" x2="100%" y2="86%"><stop offset="0%" stop-color="#F1F7FF"/><stop offset="100%" stop-color="#E3EEFF"/></linearGradient>
 </defs>
 <g font-family="Inter, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', sans-serif">
-<rect x="0.5" y="0.5" width="895" height="246" rx="22" fill="url(#card)" stroke="#C1D6F8"/>
+<rect x="0.5" y="0.5" width="895" height="267" rx="22" fill="url(#card)" stroke="#C1D6F8"/>
 <rect x="28" y="22" width="135" height="28" rx="9" fill="#DCEAFF" />
 <text x="95.5" y="41" font-size="14" fill="#1E51A3" font-weight="700" text-anchor="middle">우수 프로젝트 선정</text>
 <text x="176" y="41" font-size="15" fill="#425B7A" font-weight="550" >백엔드 개발 · 6인 팀 · 7주</text>
@@ -120,13 +120,9 @@
 </svg>
 <rect x="748" y="69" width="120" height="37" rx="10" fill="#DCEAFF" />
 <text x="808" y="94" font-size="15" fill="#1E51A3" font-weight="700" text-anchor="middle">저장소 보기 ↗</text>
-<rect x="28" y="146" width="413" height="79" rx="13" fill="#FFFFFF" stroke="#C1D6F8"/>
-<text x="44" y="174" font-size="16" fill="#425B7A" font-weight="650" >추천 피드 처리량</text>
-<text x="44" y="207" font-size="29" fill="#1E51A3" font-weight="750" letter-spacing="-.5">4.3 → 10.1 RPS</text>
-<text x="423" y="207" font-size="14" fill="#425B7A" font-weight="600" text-anchor="end">약 2.35배</text>
-<rect x="455" y="146" width="413" height="79" rx="13" fill="#FFFFFF" stroke="#C1D6F8"/>
-<text x="471" y="174" font-size="16" fill="#425B7A" font-weight="650" >추천 피드 오류율</text>
-<text x="471" y="207" font-size="29" fill="#1E51A3" font-weight="750" letter-spacing="-.5">30% → 0%</text>
-<text x="850" y="207" font-size="14" fill="#425B7A" font-weight="600" text-anchor="end">캐싱 적용 전후</text>
+<text x="28" y="154" font-size="16" fill="#1E51A3" font-weight="750" >AI 채팅 연결 안정화</text>
+<rect x="28" y="166" width="840" height="81" rx="13" fill="#FFFFFF" stroke="#C1D6F8"/>
+<text x="45" y="199" font-size="25" fill="#1E51A3" font-weight="750" >RabbitMQ로 AI 응답 비동기 처리</text>
+<text x="45" y="226" font-size="17" fill="#425B7A" font-weight="550" >Gemini 응답 대기로 끊기던 WebSocket 연결 개선</text>
 </g>
 </svg>

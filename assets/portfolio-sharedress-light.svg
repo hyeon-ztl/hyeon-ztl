@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="896" height="247" viewBox="0 0 896 247" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="268" viewBox="0 0 896 268" role="img">
 <title>ShareDress</title>
 <defs>
 <linearGradient id="card" x2="100%" y2="86%"><stop offset="0%" stop-color="#F9F3FF"/><stop offset="100%" stop-color="#EDE4FF"/></linearGradient>
 </defs>
 <g font-family="Inter, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', sans-serif">
-<rect x="0.5" y="0.5" width="895" height="246" rx="22" fill="url(#card)" stroke="#D9C7F4"/>
+<rect x="0.5" y="0.5" width="895" height="267" rx="22" fill="url(#card)" stroke="#D9C7F4"/>
 <rect x="28" y="22" width="135" height="28" rx="9" fill="#ECE0FF" />
 <text x="95.5" y="41" font-size="14" fill="#603AA2" font-weight="700" text-anchor="middle">우수 프로젝트 선정</text>
 <text x="176" y="41" font-size="15" fill="#645384" font-weight="550" >팀장 및 웹 개발 · 7주</text>
@@ -20,13 +20,12 @@
 </svg>
 <rect x="748" y="69" width="120" height="37" rx="10" fill="#ECE0FF" />
 <text x="808" y="94" font-size="15" fill="#603AA2" font-weight="700" text-anchor="middle">저장소 보기 ↗</text>
-<rect x="28" y="146" width="413" height="79" rx="13" fill="#FFFFFF" stroke="#D9C7F4"/>
-<text x="44" y="174" font-size="16" fill="#645384" font-weight="650" >회원가입 전환율</text>
-<text x="44" y="207" font-size="29" fill="#603AA2" font-weight="750" letter-spacing="-.5">4% → 21.3%</text>
-<text x="423" y="207" font-size="14" fill="#645384" font-weight="600" text-anchor="end"></text>
-<rect x="455" y="146" width="413" height="79" rx="13" fill="#FFFFFF" stroke="#D9C7F4"/>
-<text x="471" y="174" font-size="16" fill="#645384" font-weight="650" >응답 시간</text>
-<text x="471" y="207" font-size="29" fill="#603AA2" font-weight="750" letter-spacing="-.5">3,391 → 902 ms</text>
-<text x="850" y="207" font-size="14" fill="#645384" font-weight="600" text-anchor="end">73.4% 감소</text>
+<text x="28" y="154" font-size="16" fill="#603AA2" font-weight="750" >코디 추천 화면 개선</text>
+<rect x="28" y="166" width="413" height="81" rx="13" fill="#FFFFFF" stroke="#D9C7F4"/>
+<text x="44" y="194" font-size="17" fill="#645384" font-weight="650" >추천 완료 전 이탈률</text>
+<text x="44" y="229" font-size="30" fill="#603AA2" font-weight="750" letter-spacing="-.5">약 70% → 30%</text>
+<rect x="455" y="166" width="413" height="81" rx="13" fill="#FFFFFF" stroke="#D9C7F4"/>
+<text x="471" y="194" font-size="17" fill="#645384" font-weight="650" >전체 가입 전환율</text>
+<text x="471" y="229" font-size="30" fill="#603AA2" font-weight="750" letter-spacing="-.5">9% → 21.3%</text>
 </g>
 </svg>
