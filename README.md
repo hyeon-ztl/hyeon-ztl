@@ -8,8 +8,8 @@
 
 ## Featured Projects
 
-<a href="https://github.com/hyeon-ztl/fil-lit#readme"><img src="./assets/portfolio-fillit-light.svg#gh-light-mode-only" width="100%" alt="FILLIT · 우수 프로젝트 선정 · AI 기반 영어 학습 SNS · 백엔드 개발 · 6인 팀 · 7주 · 처리량 4.3에서 10.1 RPS, 오류율 30%에서 0% · 저장소 보기"></a>
-<a href="https://github.com/hyeon-ztl/fil-lit#readme"><img src="./assets/portfolio-fillit-dark.svg#gh-dark-mode-only" width="100%" alt="FILLIT · 우수 프로젝트 선정 · AI 기반 영어 학습 SNS · 백엔드 개발 · 6인 팀 · 7주 · 처리량 4.3에서 10.1 RPS, 오류율 30%에서 0% · 저장소 보기"></a>
+<a href="https://github.com/hyeon-ztl/fil-lit#gh-light-mode-only"><img src="./assets/portfolio-fillit-light.svg#gh-light-mode-only" width="100%" alt="FILLIT · 우수 프로젝트 선정 · AI 기반 영어 학습 SNS · 백엔드 개발 · 6인 팀 · 7주 · 처리량 4.3에서 10.1 RPS, 오류율 30%에서 0% · 저장소 보기"></a>
+<a href="https://github.com/hyeon-ztl/fil-lit#gh-dark-mode-only"><img src="./assets/portfolio-fillit-dark.svg#gh-dark-mode-only" width="100%" alt="FILLIT · 우수 프로젝트 선정 · AI 기반 영어 학습 SNS · 백엔드 개발 · 6인 팀 · 7주 · 처리량 4.3에서 10.1 RPS, 오류율 30%에서 0% · 저장소 보기"></a>
 
 <details>
 <summary><strong>FILLIT에서 해결한 문제</strong></summary>
@@ -19,8 +19,8 @@
 
 </details>
 
-<a href="https://github.com/hyeon-ztl/ShareDress#readme"><img src="./assets/portfolio-sharedress-light.svg#gh-light-mode-only" width="100%" alt="ShareDress · 우수 프로젝트 선정 · 사용자 참여형 패션 추천 플랫폼 · 팀장 및 웹 개발 · 7주 · 회원가입 전환율 4%에서 21.3%, 응답 시간 3,391ms에서 902ms · 저장소 보기"></a>
-<a href="https://github.com/hyeon-ztl/ShareDress#readme"><img src="./assets/portfolio-sharedress-dark.svg#gh-dark-mode-only" width="100%" alt="ShareDress · 우수 프로젝트 선정 · 사용자 참여형 패션 추천 플랫폼 · 팀장 및 웹 개발 · 7주 · 회원가입 전환율 4%에서 21.3%, 응답 시간 3,391ms에서 902ms · 저장소 보기"></a>
+<a href="https://github.com/hyeon-ztl/ShareDress#gh-light-mode-only"><img src="./assets/portfolio-sharedress-light.svg#gh-light-mode-only" width="100%" alt="ShareDress · 우수 프로젝트 선정 · 사용자 참여형 패션 추천 플랫폼 · 팀장 및 웹 개발 · 7주 · 회원가입 전환율 4%에서 21.3%, 응답 시간 3,391ms에서 902ms · 저장소 보기"></a>
+<a href="https://github.com/hyeon-ztl/ShareDress#gh-dark-mode-only"><img src="./assets/portfolio-sharedress-dark.svg#gh-dark-mode-only" width="100%" alt="ShareDress · 우수 프로젝트 선정 · 사용자 참여형 패션 추천 플랫폼 · 팀장 및 웹 개발 · 7주 · 회원가입 전환율 4%에서 21.3%, 응답 시간 3,391ms에서 902ms · 저장소 보기"></a>
 
 <details>
 <summary><strong>ShareDress에서 개선한 흐름</strong></summary>
